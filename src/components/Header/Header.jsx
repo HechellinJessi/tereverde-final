@@ -3,7 +3,7 @@ import React from 'react';
 export function Header({ onOpenLogin }) {
   return (
     <header className="hero">
-      {/* <div className="admin-strip">
+      <div className="admin-strip">
         <div className="container admin-strip-inner">
           <p><strong>Login para ADM:</strong> acesso de atualização de disponibilidade e horários.</p>
           <div className="admin-strip-actions">
@@ -11,7 +11,7 @@ export function Header({ onOpenLogin }) {
             <a className="btn btn-secondary" href="#admin">Ir para painel</a>
           </div>
         </div>
-      </div> */}
+      </div>
 
       <nav className="topbar container">
         <div className="brand">Terê Verde Online</div>
