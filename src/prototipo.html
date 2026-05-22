@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protótipo Fiel - TerêVerde</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Fundo exato do print: Verde escuro com leve textura/imagem ao fundo */
+        .bg-hero {
+            background: linear-gradient(to right, rgba(23, 107, 72, 0.98) 30%, rgba(30, 130, 85, 0.85)), url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&q=80&w=1920') center/cover;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-800 bg-[#e8f5ea]"> <div class="bg-hero min-h-[65vh] flex flex-col relative text-white">
+        <nav class="flex justify-between items-center px-10 py-6 w-full">
+            <div class="font-bold text-lg tracking-wide">Terê Verde Online</div>
+            
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+                <a href="#" class="hover:text-emerald-200">Parques</a>
+                <a href="#" class="hover:text-emerald-200">Mapa</a>
+                <a href="#" class="hover:text-emerald-200">Atendimento</a>
+                <a href="#" class="hover:text-emerald-200">Eventos</a>
+                <a href="#" class="hover:text-emerald-200">Condições</a>
+            </div>
+            
+            <div class="flex gap-3">
+                <button class="bg-white text-emerald-900 px-6 py-2 rounded-full text-sm font-bold shadow-sm hover:bg-slate-100 transition">Login Visitante</button>
+                <button class="bg-emerald-900 text-white border border-emerald-700 px-6 py-2 rounded-full text-sm font-bold hover:bg-emerald-800 transition">Login Painel</button>
+            </div>
+        </nav>
+
+        <main class="flex-grow flex items-center px-10 w-full mt-4">
+            <div class="max-w-2xl">
+                <p class="text-emerald-300 text-xs font-bold tracking-widest uppercase mb-4">O SEU GUIA LOCAL</p>
+                <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+                    Explore Teresópolis com informação clara, humana e atualizada
+                </h1>
+                <p class="text-emerald-50 text-lg mb-8 leading-relaxed max-w-xl opacity-90">
+                    Acompanhe trilhas, ar, chuvas, biodiversidade, eventos e a voz das pessoas para uma região com mais segurança e consciência ambiental.
+                </p>
+                <div class="flex gap-4">
+                    <button class="bg-white text-emerald-900 px-8 py-3 rounded-full font-bold shadow-md hover:bg-slate-100 transition">Ver trilhas</button>
+                    <button class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-emerald-900 transition">Ver o mapa online</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <section class="px-10 py-12 w-full">
+        <h2 class="text-emerald-900 text-xl font-bold mb-6">Parques citados no desafio</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100 flex flex-col justify-between">
+                <div>
+                    <h3 class="font-bold text-emerald-900 mb-3 text-lg">Parque Nacional da Serra dos Órgãos</h3>
+                    <p class="text-slate-600 text-sm mb-4 leading-relaxed">Abriga a maior rede de trilhas do Brasil, incluindo a famosa travessia Petrópolis-Teresópolis e o pico Dedo de Deus.</p>
+                </div>
+                <div class="text-xs text-slate-500 bg-slate-50 p-3 rounded border border-slate-100"><span class="font-semibold text-emerald-700">Destaque:</span> Trilhas de alta montanha, cachoeiras e preservação federal.</div>
+            </div>
+            
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100 flex flex-col justify-between">
+                <div>
+                    <h3 class="font-bold text-emerald-900 mb-3 text-lg">Parque Estadual dos Três Picos</h3>
+                    <p class="text-slate-600 text-sm mb-4 leading-relaxed">O maior parque estadual do Rio de Janeiro, com níveis altíssimos de biodiversidade e o imponente Pico Maior.</p>
+                </div>
+                <div class="text-xs text-slate-500 bg-slate-50 p-3 rounded border border-slate-100"><span class="font-semibold text-emerald-700">Destaque:</span> Montanhismo avançado e proteção de mananciais hídricos.</div>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-emerald-100 flex flex-col justify-between">
+                <div>
+                    <h3 class="font-bold text-emerald-900 mb-3 text-lg">Parque Natural Municipal Montanhas de Teresópolis</h3>
+                    <p class="text-slate-600 text-sm mb-4 leading-relaxed">Uma joia da conservação municipal protegendo ecossistemas frágeis da Mata Atlântica diretamente conectados à cidade.</p>
+                </div>
+                <div class="text-xs text-slate-500 bg-slate-50 p-3 rounded border border-slate-100"><span class="font-semibold text-emerald-700">Destaque:</span> Pedra da Tartaruga e fácil acesso para ecoturismo local.</div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

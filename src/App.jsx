@@ -57,12 +57,12 @@ function App() {
           <button className="btn-report-chic desktop-only" onClick={() => setIsIncidentOpen(true)}>
             Reportar
           </button>
-          <button className="btn-admin-icon" onClick={() => setIsLoginOpen(true)} title="Acesso Restrito">
+          {/* <button className="btn-admin-icon" onClick={() => setIsLoginOpen(true)} title="Acesso Restrito">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
               <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
             </svg>
-          </button>
+          </button> */}
           
           <button 
             className="mobile-menu-btn" 
